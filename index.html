@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tratado de Tordesilhas | História Mundial</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="icone.png" type="image/png">
+
+    <style>
+        /* [Seu CSS de index.html] */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Poppins", "Segoe UI", sans-serif;
+            color: #fff;
+            background: linear-gradient(135deg, #002B5B, #004AAD, #6A5ACD, #B57EDC);
+            background-size: 400% 400%;
+            animation: bgMove 12s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes bgMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* ======= CABEÇALHO ======= */
+        header {
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(12px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            z-index: 100;
+            transition: all 0.4s ease;
+        }
+
+        header h2 {
+            color: #ffea00;
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 500;
+            font-size: 1rem;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 0%;
+            height: 2px;
+            background: #ffea00;
+            transition: width 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ffea00;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        /* ======= CONTEÚDO PRINCIPAL ======= */
+        main {
+            margin-top: 120px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(12px);
+            border-radius: 15px;
+            padding: 70px 80px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            animation: fadeIn 1.5s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 25px;
+            color: #fff;
+            text-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        p {
+            font-size: 1.15rem;
+            color: #f0f0f0;
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+
+        /* ======= BOTÕES ======= */
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        a.botao {
+            text-decoration: none;
+            color: #fff;
+            background: linear-gradient(135deg, #00b7ff, #0077cc);
+            padding: 12px 36px;
+            border-radius: 10px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            transition: all 0.35s ease;
+            box-shadow: 0 4px 15px rgba(0, 119, 204, 0.4);
+        }
+
+        a.botao:hover {
+            transform: translateY(-4px) scale(1.05);
+            background: linear-gradient(135deg, #0095ff, #005fa3);
+            box-shadow: 0 8px 25px rgba(0, 119, 204, 0.5);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+
+        /* ======= RESPONSIVIDADE ======= */
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+                padding: 15px 25px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            main {
+                padding: 45px 30px;
+                margin: 140px 15px 60px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+
+            a.botao {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h2>História Mundial</h2>
+        <nav>
+            <ul>
+                <li><a href="./index.html" style="color:#ffea00;">Início</a></li>
+                <li><a href="./Sobre.html">Sobre</a></li>
+                <li><a href="./Acordo.html">Acordo</a></li>
+                <li><a href="./quiz.html">Quiz</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Tratado de Tordesilhas</h1>
+        <p>
+            1494: O ano em que o mundo foi dividido. Explore a audaciosa diplomacia entre os reinos de Portugal** e Espanha no auge das Grandes Navegações. Compreenda como a famosa linha imaginária no Atlântico evitou uma guerra e definiu o destino das terras, moldando permanentemente a identidade e as fronteiras do Brasil.
+        </p>
+        <div class="links">
+            <a href="./Sobre.html" class="botao">📜 Sobre</a>
+            <a href="./Acordo.html" class="botao">🤝 Acordo</a>
+            <a href="./quiz.html" class="botao">❓ Quiz</a> 
+        </div>
+    </main>
+
+    <footer>© 2025 História Mundial</footer>
+</body>
+</html>
